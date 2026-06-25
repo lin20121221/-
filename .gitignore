@@ -1,0 +1,38 @@
+# Qt build directories
+build/
+build-*/
+
+# Qt Creator files
+*.pro.user
+*.pro.user.*
+.qtcreator/
+
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+
+# Qt moc files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Qt cache
+.qmake.stash
